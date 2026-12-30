@@ -1,0 +1,10 @@
+#!/bin/sh
+[ "$1" = configure ] || exit 0
+KEY=com.apple.frontrow.appliance.legacyvideo; M=/var/mobile/Library/Caches/AppleTV/MainMenu; A=/Applications/AppleTV.app
+mkdir -p $M && cp $A/$KEY@720p.png $M/$KEY@720.png && cp $A/$KEY@1080p.png $M/$KEY@1080.png && chown -R mobile:mobile $M
+rm -f /var/mobile/Library/Caches/LegacyVideo.boot
+mkdir -p /var/mobile/Media/Film && chown mobile:mobile /var/mobile/Media/Film
+P=/Library/LaunchDaemons/com.legacyappletv.share.plist; chown root:wheel $P /usr/libexec/latvshare
+launchctl unload $P >/dev/null 2>&1; launchctl load $P
+[ -n "$ATV_NO_RESTART" ] || killall AppleTV >/dev/null 2>&1
+exit 0

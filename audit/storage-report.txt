@@ -1,0 +1,45 @@
+Apple TV audit, 2026-12-30. Taken read-only, before any repair.
+
+===== Filesystems
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/disk0s1s1        1.4G  862M  460M  66% /
+devfs                  27K   27K     0 100% /dev
+/dev/disk0s1s2        6.1G  687M  5.5G  12% /private/var
+Filesystem            Inodes   IUsed   IFree IUse% Mounted on
+/dev/disk0s1s1        341685  224045  117640   66% /
+devfs                    152     152       0  100% /dev
+/dev/disk0s1s2       1593671  175689 1417982   12% /private/var
+/dev/disk0s1s1 on / (hfs, local, journaled)
+devfs on /dev (devfs, local, nobrowse)
+/dev/disk0s1s2 on /private/var (hfs, local, nodev, nosuid, journaled, noatime, protect)
+
+===== fstab
+/dev/disk0s1s1 / hfs ro 0 1
+/dev/disk0s1s2 /private/var hfs rw,nosuid,nodev 0 2
+
+===== Usage
+604M	/var/stash
+11M	/var/mobile/Library
+780K	/var/mobile/Media
+2.2M	/var/lib
+37M	/var/cache
+4.0K	/var/log
+4.8M	/Library
+102M	/usr
+
+===== Applications
+712K	/Applications/AdSheet.app
+238M	/Applications/AppleTV.app
+52K	/Applications/Family.app
+144M	/Applications/Kodi.frappliance
+52K	/Applications/ShareBear.app
+0	/Applications/Utilities
+496K	/Applications/WhatsNew.app
+
+===== Stash
+total 0
+drwxr-xr-x  5 root   wheel  170 Dec 30 12:34 .
+drwxr-xr-x 31 root   wheel 1190 Dec 30 12:34 ..
+drwxrwxr-x  9 root   admin  306 Dec 30 13:04 Applications
+drwx---r--  8 mobile staff 1394 Dec 30 12:35 include
+drwxr-xr-x 18 root   wheel  680 Dec 30 13:04 share

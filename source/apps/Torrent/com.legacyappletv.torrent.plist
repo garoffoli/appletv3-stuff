@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key><string>com.legacyappletv.torrent</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/transmission-daemon</string><string>-f</string><string>-g</string><string>/var/mobile/Library/Torrent</string>
+	</array>
+	<key>EnvironmentVariables</key><dict><key>TRANSMISSION_WEB_HOME</key><string>/usr/share/transmission/web</string><key>HOME</key><string>/var/mobile</string></dict>
+	<key>RunAtLoad</key><true/>
+	<key>UserName</key><string>mobile</string>
+	<key>Nice</key><integer>10</integer>
+	<key>SoftResourceLimits</key><dict><key>NumberOfFiles</key><integer>512</integer></dict>
+</dict>
+</plist>

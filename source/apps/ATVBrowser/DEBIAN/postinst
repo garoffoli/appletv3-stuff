@@ -1,0 +1,7 @@
+#!/bin/sh
+[ "$1" = configure ] || exit 0
+KEY=com.atvbrowser.appliance; M=/var/mobile/Library/Caches/AppleTV/MainMenu; A=/Applications/AppleTV.app
+mkdir -p $M && cp $A/$KEY@720p.png $M/$KEY@720.png && cp $A/$KEY@1080p.png $M/$KEY@1080.png && chown -R mobile:mobile $M
+rm -f /var/mobile/Library/Caches/ATVBrowser.boot
+[ -n "$ATV_NO_RESTART" ] || killall AppleTV >/dev/null 2>&1
+exit 0

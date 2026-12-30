@@ -1,0 +1,10 @@
+Package: com.legacyappletv.iptv
+Name: Internet TV
+Version: 1.2-4
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Description: Plays M3U channel lists on the Apple TV 3 home screen
+ Uses the system's own player and HTTPS. Lists are in /var/mobile/Library/IPTV/playlists.txt.

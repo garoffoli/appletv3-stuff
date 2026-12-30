@@ -1,0 +1,8 @@
+#!/bin/sh
+[ "$1" = configure ] || exit 0
+S=/var/lib/legacyappletv
+T=/private/var/Keychains/TrustStore.sqlite3
+mkdir -p $S
+# the trust store as it was before the first install, for removal
+[ -f $S/TrustStore.before-cacerts ] || cp -p $T $S/TrustStore.before-cacerts || exit 1
+/usr/libexec/legacyappletv/cainjector /usr/share/legacyappletv/cacerts

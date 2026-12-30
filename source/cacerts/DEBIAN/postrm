@@ -1,0 +1,8 @@
+#!/bin/sh
+case "$1" in remove|purge) ;; *) exit 0 ;; esac
+S=/var/lib/legacyappletv/TrustStore.before-cacerts
+if [ -f $S ]; then
+  cp -p $S /private/var/Keychains/TrustStore.sqlite3 && rm -f $S
+  killall securityd 2>/dev/null
+fi
+exit 0

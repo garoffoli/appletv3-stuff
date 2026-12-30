@@ -1,0 +1,2 @@
+// from com.legacyappletv.apt-https
+Dir::Bin::methods "/usr/lib/legacyappletv/apt/methods";

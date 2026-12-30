@@ -1,0 +1,11 @@
+Package: com.legacyappletv.youtube
+Name: YouTube name, banner and Italian for FrontTube
+Version: 1.0-9
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: atv-fronttube (>= 1.0), mobilesubstrate
+Maintainer: AppleTV3-Restoration (local build)
+Description: Shows FrontTube as YouTube, with its own banner and Italian texts
+ Changes no file of FrontTube or Apple, so FrontTube's own updates keep working. Italian is used when the Apple TV
+ is set to Italian. Removing the package brings back FrontTube's own look.

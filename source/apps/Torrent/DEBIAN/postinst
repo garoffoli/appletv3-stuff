@@ -1,0 +1,28 @@
+#!/bin/sh
+[ "$1" = configure ] || exit 0
+D=/var/mobile/Library/Torrent; P=/Library/LaunchDaemons/com.legacyappletv.torrent.plist
+mkdir -p $D /var/mobile/Media/Film
+# Uploads as much as was downloaded, then stops. The page answers only to this box and the home network.
+[ -f $D/settings.json ] || cat > $D/settings.json <<E
+{
+    "download-dir": "/var/mobile/Media/Film",
+    "rpc-enabled": true,
+    "rpc-port": 9091,
+    "rpc-whitelist-enabled": true,
+    "rpc-whitelist": "127.0.0.1,192.168.*.*",
+    "peer-limit-global": 60,
+    "peer-limit-per-torrent": 50,
+    "speed-limit-up": 100,
+    "speed-limit-up-enabled": true,
+    "ratio-limit": 1,
+    "ratio-limit-enabled": true,
+    "idle-seeding-limit": 30,
+    "idle-seeding-limit-enabled": true,
+    "download-queue-size": 2,
+    "port-forwarding-enabled": false,
+    "rename-partial-files": true
+}
+E
+chown -R mobile:mobile $D /var/mobile/Media/Film; chown root:wheel $P
+launchctl unload $P >/dev/null 2>&1; launchctl load $P
+exit 0

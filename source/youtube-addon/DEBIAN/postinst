@@ -1,0 +1,5 @@
+#!/bin/sh
+[ "$1" = configure ] || exit 0
+sh /Applications/FrontTube.app/apply-art.sh
+[ -n "$ATV_NO_RESTART" ] || killall AppleTV >/dev/null 2>&1
+exit 0

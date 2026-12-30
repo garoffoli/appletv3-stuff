@@ -1,0 +1,10 @@
+Package: com.rasdras.atvbrowser
+Name: Browser
+Version: 0.3.5-3
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Description: Experimental web browser for the Apple TV 3
+ Release from github.com/RASDRAS/ATVBrowser (MIT), with the icon in the right size and the name under it.

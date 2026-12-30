@@ -1,0 +1,12 @@
+Package: com.legacyappletv.torrent
+Name: Transmission
+Version: 2.77-1
+Architecture: iphoneos-arm
+Section: Networking
+Priority: optional
+Depends: firmware (>= 8.0)
+Conflicts: cc.fopina.transmission
+Replaces: cc.fopina.transmission
+Maintainer: AppleTV3-Restoration (local build)
+Description: BitTorrent client with a web page on port 9091
+ Transmission 2.77 as built by fopina for the BigBoss repository, unmodified. Downloads go to /var/mobile/Media/Film.

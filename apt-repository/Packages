@@ -1,0 +1,195 @@
+Package: atv-fronttube
+Name: FrontTube
+Version: 1.0
+Installed-Size: 1916
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: mobilesubstrate
+Maintainer: melisa <337398795+icedcherrybrownielatte@users.noreply.github.com>
+Filename: ./atv-fronttube_1.0_iphoneos-arm.deb
+Size: 911266
+MD5sum: 226383cddfd1b13ad47ae3d80e35fa86
+SHA1: 95fa8d8a0a4f033e76968b8762962d10a7e924a0
+SHA256: 29084f1246d9235cec08a6330b86f25159a59ef681ac44360e1b23b437f3fefd
+Description: Unofficial YouTube player for the Apple TV 3
+ A native app in the style of YouTube's 2018 TV app, with its own tile on the home screen. Needs only the jailbreak.
+ Not made by, affiliated with or endorsed by Google or YouTube.
+ Updates itself when its repo offers a newer signed version (Settings, Automatic updates).
+
+Package: com.jellyfintv
+Name: JellyfinTV
+Version: 1.0.0-1
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Maintainer: mcMineyC
+Depends: firmware (>= 8.0), firmware (<< 9.0)
+Installed-Size: 1596
+Filename: ./com.jellyfintv_1.0.0-1_iphoneos-arm.deb
+Size: 659950
+MD5sum: f741af75ca4d50bc85b0a9aeb042a33b
+SHA1: ad38c1da83c67feaa245a81ccce46b807613230c
+SHA256: 43eb12bd62c5d23d8111e1d1020ca632f73915c95e57e56fa66ee1de29b5a7f0
+Description: Jellyfin client for the Apple TV 3
+ Browse and play a Jellyfin server's movies, shows and music on a jailbroken Apple TV 3.
+
+Package: com.jellyfintv
+Name: JellyfinTV
+Version: 1.0.0
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Maintainer: mcMineyC
+Depends: firmware (>= 8.0), firmware (<< 9.0)
+Installed-Size: 1596
+Filename: ./com.jellyfintv_1.0.0_iphoneos-arm.deb
+Size: 1056860
+MD5sum: aab4a9b638476e42645644e336f6d60f
+SHA1: fa95ed4d0bfdca53520a2215e01c923feb72ce01
+SHA256: 7136476485687fc1b2bead78efd73632505fbe1bda3df2716b5a5819674e30bd
+Description: Jellyfin client for the Apple TV 3
+ Browse and play a Jellyfin server's movies, shows and music on a jailbroken Apple TV 3.
+
+Package: com.legacyappletv.apt-https
+Name: HTTPS for APT
+Version: 1.0-1
+Installed-Size: 885
+Architecture: iphoneos-arm
+Section: Packaging
+Priority: optional
+Depends: apt7-lib, com.legacyappletv.cacerts
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.apt-https_1.0-1_iphoneos-arm.deb
+Size: 520576
+MD5sum: 770650bffeb68b527388f498500b170b
+SHA1: 388ef2f6d0d6b927636929b6c3e72e4ce13570d4
+SHA256: 430f0fda4222b38c1b2c95db9f2490f5e81c6ff82b6237ea4fe2f41038b1ae85
+Description: Lets apt-get use modern HTTPS repositories
+ Adds the CFNetwork downloader from apt7-lib 0.7.25.3-16 (Telesphoreo, GPL) in its own folder, because that
+ apt7-lib as a whole breaks the installed Cydia. Replaces no file; removing it restores the old behaviour.
+
+Package: com.legacyappletv.cacerts
+Name: Modern CA certificates
+Version: 1.0-1
+Installed-Size: 169
+Architecture: iphoneos-arm
+Section: System
+Priority: optional
+Depends: firmware (>= 8.0)
+Conflicts: xyz.regulad.blackb0x.cainjector
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.cacerts_1.0-1_iphoneos-arm.deb
+Size: 95068
+MD5sum: 2ae0fe3f4e9129d828a675eb46f5a848
+SHA1: fbffd543587947c22e136260e79b813be17d85b7
+SHA256: a9e761476adddef5fb71d17620aec06a0c1777b02496aeb83b91696da156a71a
+Description: Mozilla's current root certificates for Apple TV Software 7.x
+ Adds 113 roots to the system's additional trust store. No Apple file is changed.
+ Installer binary: cainjector from regulad/Blackb0x-- (package 20260923.80).
+
+Package: com.legacyappletv.iptv
+Name: Internet TV
+Version: 1.2-4
+Installed-Size: 108
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.iptv_1.2-4_iphoneos-arm.deb
+Size: 46568
+MD5sum: 582ef74a3e5f72cd4d461f1435cfefd2
+SHA1: 937bf2e2b4ce634eb739132498f241d97e7b35e4
+SHA256: 4ff35ae7622300dc8d62559744eb310b4eea526c4f56918e585da5cc762275d3
+Description: Plays M3U channel lists on the Apple TV 3 home screen
+ Uses the system's own player and HTTPS. Lists are in /var/mobile/Library/IPTV/playlists.txt.
+
+Package: com.legacyappletv.plaza
+Name: Nightwave Plaza
+Version: 1.0-4
+Installed-Size: 150
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.plaza_1.0-4_iphoneos-arm.deb
+Size: 105614
+MD5sum: b46c877514484d687bfaf2c3b07ed71f
+SHA1: 382c95bf9da2ce617fbd0fdc23681e377ca9d39b
+SHA256: a18fa8bd7cd8c88eee776114d29198ebd6052c51440ab0460e9952bf608a0385
+Description: Vaporwave radio plaza.one on the Apple TV 3 home screen
+ Unofficial. Icon and addresses from github.com/nightwaveplaza/app-ios (MIT).
+
+Package: com.legacyappletv.torrent
+Name: Transmission
+Version: 2.77-1
+Installed-Size: 6345
+Architecture: iphoneos-arm
+Section: Networking
+Priority: optional
+Depends: firmware (>= 8.0)
+Conflicts: cc.fopina.transmission
+Replaces: cc.fopina.transmission
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.torrent_2.77-1_iphoneos-arm.deb
+Size: 2746800
+MD5sum: 2294b2312781479d85d51bbb81c0c033
+SHA1: ed33a37fb079738b5d721d9eb6977516da39f0c9
+SHA256: 256370b6a9ddbb5b3abed840fee6ed0ccbd51528f9708a2a70b957c6557c8406
+Description: BitTorrent client with a web page on port 9091
+ Transmission 2.77 as built by fopina for the BigBoss repository, unmodified. Downloads go to /var/mobile/Media/Film.
+
+Package: com.legacyappletv.video
+Name: Video
+Version: 1.1-5
+Installed-Size: 431
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.video_1.1-5_iphoneos-arm.deb
+Size: 186856
+MD5sum: 041b1977164b90807e3e10b7e0cfb835
+SHA1: 91880929fa7462dd213109768f2cf6a39f39d2d5
+SHA256: 4abe92f51a8e50d1442f972e5b457d8a97681dd07f8f324bd246ad862dccd598
+Description: Plays the video and music files on the Apple TV 3
+ mp4, m4v, mov, mp3 and m4a files in /var/mobile/Media/Film and on SMB 2 and 3 shares, with srt and vtt subtitles.
+ Uses libsmb2 6.0.0 (LGPL 2.1, github.com/sahlberg/libsmb2).
+
+Package: com.legacyappletv.youtube
+Name: YouTube name, banner and Italian for FrontTube
+Version: 1.0-9
+Installed-Size: 75
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: atv-fronttube (>= 1.0), mobilesubstrate
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.youtube_1.0-9_iphoneos-arm.deb
+Size: 45064
+MD5sum: 04ac095940be53e7c7e0b799ac5734f6
+SHA1: 876a1e7d7a73c83dcd9bd0863bfe4b3f8299dd6f
+SHA256: 630fe69c779917d73f19bce064e8f0407903792bd1fb066d3a9dd489df0208a7
+Description: Shows FrontTube as YouTube, with its own banner and Italian texts
+ Changes no file of FrontTube or Apple, so FrontTube's own updates keep working. Italian is used when the Apple TV
+ is set to Italian. Removing the package brings back FrontTube's own look.
+
+Package: com.rasdras.atvbrowser
+Name: Browser
+Version: 0.3.5-3
+Installed-Size: 640
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.rasdras.atvbrowser_0.3.5-3_iphoneos-arm.deb
+Size: 560744
+MD5sum: 46902836f7d8a4d121f672a66262e5a1
+SHA1: 4a888ecedc6439e7c6219a2cf057ece0595813bb
+SHA256: 51e579d4b08f7795f9d84682def10292bb0eea01e2344e68aba0f49b3fc65fa0
+Description: Experimental web browser for the Apple TV 3
+ Release from github.com/RASDRAS/ATVBrowser (MIT), with the icon in the right size and the name under it.

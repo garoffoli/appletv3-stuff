@@ -1,0 +1,6 @@
+# Apple system files and device configuration: private, kept only locally
+/backups/
+# lists the devices on the home network
+/audit/system-audit.txt
+# same packages as apt-repository/
+/deb/

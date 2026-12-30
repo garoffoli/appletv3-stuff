@@ -1,0 +1,11 @@
+Package: com.legacyappletv.video
+Name: Video
+Version: 1.1-5
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Description: Plays the video and music files on the Apple TV 3
+ mp4, m4v, mov, mp3 and m4a files in /var/mobile/Media/Film and on SMB 2 and 3 shares, with srt and vtt subtitles.
+ Uses libsmb2 6.0.0 (LGPL 2.1, github.com/sahlberg/libsmb2).

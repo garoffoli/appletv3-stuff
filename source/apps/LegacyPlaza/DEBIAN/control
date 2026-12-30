@@ -1,0 +1,10 @@
+Package: com.legacyappletv.plaza
+Name: Nightwave Plaza
+Version: 1.0-4
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Description: Vaporwave radio plaza.one on the Apple TV 3 home screen
+ Unofficial. Icon and addresses from github.com/nightwaveplaza/app-ios (MIT).

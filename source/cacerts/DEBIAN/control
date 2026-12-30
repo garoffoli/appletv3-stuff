@@ -1,0 +1,12 @@
+Package: com.legacyappletv.cacerts
+Name: Modern CA certificates
+Version: 1.0-1
+Architecture: iphoneos-arm
+Section: System
+Priority: optional
+Depends: firmware (>= 8.0)
+Conflicts: xyz.regulad.blackb0x.cainjector
+Maintainer: AppleTV3-Restoration (local build)
+Description: Mozilla's current root certificates for Apple TV Software 7.x
+ Adds 113 roots to the system's additional trust store. No Apple file is changed.
+ Installer binary: cainjector from regulad/Blackb0x-- (package 20260923.80).

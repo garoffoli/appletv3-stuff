@@ -1,0 +1,19 @@
+Origin: AppleTV3-Restoration
+Label: AppleTV3-Restoration
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm
+Components: main
+Date: Wed, 30 Dec 2026 15:33:48 GMT
+MD5Sum:
+ 077c4df7e8386d3a050f699b7f0aa3af 7537 Packages
+ 67f339be9405518f8468e6bfdb061126 2932 Packages.gz
+ f13857ab3e2aad095cf39dab44c11fcb 2993 Packages.bz2
+SHA1:
+ 373224b8084a7fcf0f0fd4be8ed98bf097c950d6 7537 Packages
+ e060ce4c1fe2d3fbbad968b9df64ee3028dfe006 2932 Packages.gz
+ 357067ff456a78fca8157a72d7671046acbdfd9b 2993 Packages.bz2
+SHA256:
+ cfe107f51f00cfc9134ae6ddd1a7baafc3bcd7ca8477e88c98c6867110a20d1d 7537 Packages
+ 7299e97d08ef1db5d1cfe301ab0d866677c6b013c560ed780a3dc64585a50d5e 2932 Packages.gz
+ e83fcd69e558b39903453ac28ed3efb65aeaf5a5816f3674f42827516b1a906d 2993 Packages.bz2

@@ -1,0 +1,586 @@
+Apple TV audit, 2026-12-30. Taken read-only, before any repair.
+
+===== Untether
+total 64
+d-wxr----x  2 1000   985   136 Dec 30 12:28 .
+drwxrwxr-t 14 root admin   986 Dec 30 12:35 ..
+-rw-r--r--  1 root wheel 17057 Dec 30 12:28 expl.js
+-rw-r--r--  1 root wheel 43680 Dec 30 12:28 untether.bin
+lrwxr-xr-x 1 root admin 17 Dec 30 12:28 /--early-boot -> /untether/expl.js
+
+===== Boot arguments
+kern.bootargs:  
+boot-args	
+
+===== Launch daemons
+/Library/LaunchDaemons:
+total 8
+drwx---r--  2 mobile staff  136 Dec 30 12:28 .
+drwxrwxr-x 15 root   admin  646 Dec 30 12:35 ..
+-rw-r--r--  1 root   wheel  610 Dec 30 12:28 com.blackb0x.postinstall.plist
+-rw-r--r--  1 root   wheel 1036 Dec 30 12:28 com.openssh.sshd.plist
+
+/System/Library/LaunchDaemons:
+total 16
+drwxr-xr-x  2 root wheel  6018 Dec 30 12:29 .
+drwxr-xr-x 44 root wheel  1496 Mar  8  2022 ..
+-rw-r--r--  1 root wheel   265 Mar  8  2022 bootps.plist
+-rw-r--r--  1 root wheel   286 Mar  8  2022 com.apple.ABDatabaseDoctor.plist
+-rw-r--r--  1 root wheel   332 Mar  8  2022 com.apple.AssetCacheLocatorService.plist
+-rw-r--r--  1 root wheel   278 Mar  8  2022 com.apple.BTServer.avrcp.plist
+-rw-r--r--  1 root wheel   298 Mar  8  2022 com.apple.BTServer.le.plist
+-rw-r--r--  1 root wheel   241 Mar  8  2022 com.apple.BTServer.map.plist
+-rw-r--r--  1 root wheel   244 Mar  8  2022 com.apple.BTServer.pbap.plist
+-rw-r--r--  1 root wheel   547 Mar  8  2022 com.apple.BTServer.plist
+-rw-r--r--  1 root wheel   269 Mar  8  2022 com.apple.BlueTool.plist
+-rw-r--r--  1 root wheel   557 Mar  8  2022 com.apple.CallHistorySyncHelper.plist
+-rw-r--r--  1 root wheel   638 Mar  8  2022 com.apple.CommCenterClassic.plist
+-rw-r--r--  1 root wheel  1594 Mar  8  2022 com.apple.CommCenterLite.plist
+-rw-r--r--  1 root wheel   162 Mar  8  2022 com.apple.CrashHousekeeping.plist
+-rw-r--r--  1 root wheel   291 Mar  8  2022 com.apple.DMHelper.plist
+-rw-r--r--  1 root wheel   142 Mar  8  2022 com.apple.DumpPanic.plist
+-rw-r--r--  1 root wheel   403 Mar  8  2022 com.apple.FileCoordination.plist
+-rw-r--r--  1 root wheel   338 Mar  8  2022 com.apple.FileProvider.plist
+-rw-r--r--  1 root wheel   267 Mar  8  2022 com.apple.GSSCred.plist
+-rw-r--r--  1 root wheel   298 Mar  8  2022 com.apple.IMLoggingAgent.plist
+-rw-r--r--  1 root wheel   235 Mar  8  2022 com.apple.MobileFileIntegrity.plist
+-rw-r--r--  1 root wheel   254 Mar  8  2022 com.apple.NetworkLinkConditioner.plist
+-rw-r--r--  1 root wheel   777 Mar  8  2022 com.apple.OTACrashCopier.plist
+-rw-r--r--  1 root wheel   433 Mar  8  2022 com.apple.OTAPKIAssetTool.plist
+-rw-r--r--  1 root wheel   203 Mar  8  2022 com.apple.OTATaskingAgent.plist
+-rw-r--r--  1 root wheel   448 Mar  8  2022 com.apple.PurpleReverseProxy.plist
+-rw-r--r--  1 root wheel   387 Mar  8  2022 com.apple.PurpleReverseProxy.ramdisk.plist
+-rw-r--r--  1 root wheel   333 Mar  8  2022 com.apple.ReportCrash.DirectoryService.plist
+-rw-r--r--  1 root wheel   303 Mar  8  2022 com.apple.ReportCrash.Jetsam.plist
+-rw-r--r--  1 root wheel   306 Mar  8  2022 com.apple.ReportCrash.SafetyNet.plist
+-rw-r--r--  1 root wheel   330 Mar  8  2022 com.apple.ReportCrash.SimulateCrash.plist
+-rw-r--r--  1 root wheel   306 Mar  8  2022 com.apple.ReportCrash.StackShot.plist
+-rw-r--r--  1 root wheel   300 Mar  8  2022 com.apple.ReportCrash.plist
+-rw-r--r--  1 root wheel   243 Mar  8  2022 com.apple.SCHelper-embedded.plist
+-rw-r--r--  1 root wheel   375 Mar  8  2022 com.apple.UserEventAgent-System.plist
+-rw-r--r--  1 root wheel   564 Mar  8  2022 com.apple.VoiceOverTouch.plist
+-rw-r--r--  1 root wheel   281 Mar  8  2022 com.apple.absd.plist
+-rw-r--r--  1 root wheel   744 Mar  8  2022 com.apple.accountsd.plist
+-rw-r--r--  1 root wheel   247 Mar  8  2022 com.apple.adid.plist
+-rw-r--r--  1 root wheel   287 Mar  8  2022 com.apple.afcd.plist
+-rw-r--r--  1 root wheel   271 Mar  8  2022 com.apple.aggregated.addaily.plist
+-rw-r--r--  1 root wheel   448 Mar  8  2022 com.apple.aggregated.plist
+-rw-r--r--  1 root wheel   841 Mar  8  2022 com.apple.airtunesd.plist
+-rw-r--r--  1 root wheel   298 Mar  8  2022 com.apple.appletv.atvmigration.plist
+-rw-r--r--  1 root wheel   300 Mar  8  2022 com.apple.appsupport.cplogd.plist
+-rw-r--r--  1 root wheel   469 Mar  8  2022 com.apple.apsd.plist
+-rw-r--r--  1 root wheel   485 Mar  8  2022 com.apple.askpermissiond.plist
+-rw-r--r--  1 root wheel   250 Mar  8  2022 com.apple.aslmanager.plist
+-rw-r--r--  1 root wheel   499 Mar  8  2022 com.apple.assertiond.plist
+-rw-r--r--  1 root wheel  1950 Mar  8  2022 com.apple.awdd.plist
+-rw-r--r--  1 root wheel   870 Mar  8  2022 com.apple.backboardd.plist
+-rw-r--r--  1 root wheel  1155 Mar  8  2022 com.apple.bird.plist
+-rw-r--r--  1 root wheel   583 Mar  8  2022 com.apple.cache_delete.plist
+-rw-r--r--  1 root wheel   394 Mar  8  2022 com.apple.certui.relay.plist
+-rw-r--r--  1 root wheel   289 Mar  8  2022 com.apple.cfnetwork.AuthBrokerAgent.plist
+-rw-r--r--  1 root wheel   290 Mar  8  2022 com.apple.cfnetwork.cfnetworkagent.plist
+-rw-r--r--  1 root wheel   245 Mar  8  2022 com.apple.cfprefsd.xpc.daemon.plist
+-rw-r--r--  1 root wheel   373 Mar  8  2022 com.apple.cloudd.plist
+-rw-r--r--  1 root wheel   479 Mar  8  2022 com.apple.cloudphotod.plist
+-rw-r--r--  1 root wheel   610 Mar  8  2022 com.apple.cmfsyncagent.plist
+-rw-r--r--  1 root wheel   655 Mar  8  2022 com.apple.configd.plist
+-rw-r--r--  1 root wheel   343 Mar  8  2022 com.apple.containermanagerd.plist
+-rw-r--r--  1 root wheel   533 Mar  8  2022 com.apple.corecaptured.plist
+-rw-r--r--  1 root wheel   747 Mar  8  2022 com.apple.coreduetd.plist
+-rw-r--r--  1 root wheel   189 Mar  8  2022 com.apple.corercd.plist
+-rw-r--r--  1 root wheel   365 Mar  8  2022 com.apple.coreservices.appleid.authentication.plist
+-rw-r--r--  1 root wheel   415 Mar  8  2022 com.apple.coreservices.appleid.passwordcheck.plist
+-rw-r--r--  1 root wheel   714 Mar  8  2022 com.apple.coreservices.lsactivity.plist
+-rw-r--r--  1 root wheel   242 Mar  8  2022 com.apple.coresymbolicationd.plist
+-rw-r--r--  1 root wheel   223 Mar  8  2022 com.apple.crash_mover.plist
+-rw-r--r--  1 root wheel   333 Mar  8  2022 com.apple.crashreportcopymobile.plist
+-rw-r--r--  1 root wheel   351 Mar  8  2022 com.apple.cvmsCompAgent_armv7.plist
+-rw-r--r--  1 root wheel   258 Mar  8  2022 com.apple.cvmsServ.plist
+-rw-r--r--  1 root wheel   506 Mar  8  2022 com.apple.device-o-matic.plist
+-rw-r--r--  1 root wheel   413 Mar  8  2022 com.apple.diagnosticd.plist
+-rw-r--r--  1 root wheel   379 Mar  8  2022 com.apple.distnoted.xpc.daemon.plist
+-rw-r--r--  1 root wheel   497 Mar  8  2022 com.apple.fairplayd.T1.plist
+-rw-r--r--  1 root wheel   380 Mar  8  2022 com.apple.familycircled.plist
+-rw-r--r--  1 root wheel   460 Mar  8  2022 com.apple.familynotificationd.plist
+-rw-r--r--  1 root wheel  1081 Mar  8  2022 com.apple.frontrow.plist
+-rw-r--r--  1 root wheel   463 Mar  8  2022 com.apple.fs_task_scheduler.plist
+-rw-r--r--  1 root wheel   295 Mar  8  2022 com.apple.fseventsd.plist
+-rw-r--r--  1 root wheel   378 Mar  8  2022 com.apple.ftp-proxy-embedded.plist
+-rw-r--r--  1 root wheel  1514 Mar  8  2022 com.apple.gamed.plist
+-rw-r--r--  1 root wheel   201 Mar  8  2022 com.apple.hangtracerd.plist
+-rw-r--r--  1 root wheel   853 Mar  8  2022 com.apple.homed.plist
+-rw-r--r--  1 root wheel   536 Mar  8  2022 com.apple.identityservicesd.plist
+-rw-r--r--  1 root wheel   620 Mar  8  2022 com.apple.idscredentialsagent.plist
+-rw-r--r--  1 root wheel   619 Mar  8  2022 com.apple.idsremoteurlconnectionagent.plist
+-rw-r--r--  1 root wheel   988 Mar  8  2022 com.apple.imautomatichistorydeletionagent.plist
+-rw-r--r--  1 root wheel   613 Mar  8  2022 com.apple.imtransferagent.plist
+-rw-r--r--  1 root wheel   832 Mar  8  2022 com.apple.ind.plist
+-rw-r--r--  1 root wheel  1130 Mar  8  2022 com.apple.itunescloudd.plist
+-rw-r--r--  1 root wheel  1078 Mar  8  2022 com.apple.itunesstored.plist
+-rw-r--r--  1 root wheel 34585 Mar  8  2022 com.apple.jetsamproperties.J33i.plist
+-rw-r--r--  1 root wheel   416 Mar  8  2022 com.apple.librariand.plist
+-rw-r--r--  1 root wheel   735 Mar  8  2022 com.apple.locationd.plist
+-rw-r--r--  1 root wheel   343 Mar  8  2022 com.apple.lsd.plist
+-rw-r--r--  1 root wheel   539 Mar  8  2022 com.apple.lskdd.plist
+-rw-r--r--  1 root wheel   338 Mar  8  2022 com.apple.lskdmsed.plist
+-rw-r--r--  1 root wheel   500 Mar  8  2022 com.apple.mDNSResponder.plist
+-rw-r--r--  1 root wheel   251 Mar  8  2022 com.apple.mDNSResponderHelper.plist
+-rw-r--r--  1 root wheel   674 Mar  8  2022 com.apple.managedconfiguration.mdmd.plist
+-rw-r--r--  1 root wheel  1062 Mar  8  2022 com.apple.managedconfiguration.profiled.plist
+-rw-r--r--  1 root wheel   454 Mar  8  2022 com.apple.managedconfiguration.teslad.plist
+-rw-r--r--  1 root wheel   245 Mar  8  2022 com.apple.mdt.plist
+-rw-r--r--  1 root wheel   367 Mar  8  2022 com.apple.mediaartworkd.plist
+-rw-r--r--  1 root wheel   578 Mar  8  2022 com.apple.medialibraryd.plist
+-rw-r--r--  1 root wheel  1548 Mar  8  2022 com.apple.mediaremoted.plist
+-rw-r--r--  1 root wheel  2479 Mar  8  2022 com.apple.mediaserverd.plist
+-rw-r--r--  1 root wheel  1077 Mar  8  2022 com.apple.mediastream.mstreamd.plist
+-rw-r--r--  1 root wheel   344 Mar  8  2022 com.apple.midiserver-ios.plist
+-rw-r--r--  1 root wheel   220 Mar  8  2022 com.apple.misagent.plist
+-rw-r--r--  1 root wheel   246 Mar  8  2022 com.apple.mobile.assertion_agent.plist
+-rw-r--r--  1 root wheel   274 Mar  8  2022 com.apple.mobile.fud.plist
+-rw-r--r--  1 root wheel   232 Mar  8  2022 com.apple.mobile.insecure_notification_proxy.plist
+-rw-r--r--  1 root wheel   413 Mar  8  2022 com.apple.mobile.installd.plist
+-rw-r--r--  1 root wheel   429 Mar  8  2022 com.apple.mobile.keybagd.plist
+-rw-r--r--  1 root wheel   237 Mar  8  2022 com.apple.mobile.lockbot.plist
+-rw-r--r--  1 root wheel   478 Mar  8  2022 com.apple.mobile.lockdown.plist
+-rw-r--r--  1 root wheel   218 Mar  8  2022 com.apple.mobile.notification_proxy.plist
+-rw-r--r--  1 root wheel   197 Mar  8  2022 com.apple.mobile.obliteration.plist
+-rw-r--r--  1 root wheel   330 Mar  8  2022 com.apple.mobile.softwareupdated.plist
+-rw-r--r--  1 root wheel  1069 Mar  8  2022 com.apple.mobile.storage_mounter.plist
+-rw-r--r--  1 root wheel   239 Mar  8  2022 com.apple.mobile_installation_proxy.plist
+-rw-r--r--  1 root wheel   699 Mar  8  2022 com.apple.mobileactivationd-iphoneos.plist
+-rw-r--r--  1 root wheel   565 Mar  8  2022 com.apple.mobileassetd.plist
+-rw-r--r--  1 root wheel   208 Mar  8  2022 com.apple.mobilecheckpoint.checkpointd.plist
+-rw-r--r--  1 root wheel   225 Mar  8  2022 com.apple.mobilegestalt.xpc.plist
+-rw-r--r--  1 root wheel   373 Mar  8  2022 com.apple.mobilestoredemod.plist
+-rw-r--r--  1 root wheel   250 Mar  8  2022 com.apple.mtmergeprops.plist
+-rw-r--r--  1 root wheel   467 Mar  8  2022 com.apple.nand_task_scheduler.plist
+-rw-r--r--  1 root wheel   254 Mar  8  2022 com.apple.neagent-ios.plist
+-rw-r--r--  1 root wheel   986 Mar  8  2022 com.apple.nehelper.plist
+-rw-r--r--  1 root wheel   199 Mar  8  2022 com.apple.nesessionmanager.plist
+-rw-r--r--  1 root wheel   711 Mar  8  2022 com.apple.networkd.plist
+-rw-r--r--  1 root wheel   234 Mar  8  2022 com.apple.networkd_privileged.plist
+-rw-r--r--  1 root wheel   178 Mar  8  2022 com.apple.nfsconf.plist
+-rw-r--r--  1 root wheel   357 Mar  8  2022 com.apple.notifyd.plist
+-rw-r--r--  1 root wheel   409 Mar  8  2022 com.apple.nsurlsessiond.plist
+-rw-r--r--  1 root wheel   299 Mar  8  2022 com.apple.nsurlstoraged.plist
+-rw-r--r--  1 root wheel   193 Mar  8  2022 com.apple.pfd.plist
+-rw-r--r--  1 root wheel   339 Mar  8  2022 com.apple.pluginkit.pkd.plist
+-rw-r--r--  1 root wheel   201 Mar  8  2022 com.apple.pluginkit.pkreporter.plist
+-rw-r--r--  1 root wheel   289 Mar  8  2022 com.apple.powerd.plist
+-rw-r--r--  1 root wheel   688 Mar  8  2022 com.apple.powerlogd.plist
+-rw-r--r--  1 root wheel   258 Mar  8  2022 com.apple.prdaily.plist
+-rw-r--r--  1 root wheel   590 Mar  8  2022 com.apple.preboardservice.plist
+-rw-r--r--  1 root wheel   357 Mar  8  2022 com.apple.racoon.plist
+-rw-r--r--  1 root wheel   544 Mar  8  2022 com.apple.revisiond.plist
+-rw-r--r--  1 root wheel   290 Mar  8  2022 com.apple.rolld.plist
+-rw-r--r--  1 root wheel   228 Mar  8  2022 com.apple.rtcreportingd.plist
+-rw-r--r--  1 root wheel   639 Mar  8  2022 com.apple.sandboxd.plist
+-rw-r--r--  1 root wheel   642 Mar  8  2022 com.apple.security.cloudkeychainproxy.plist
+-rw-r--r--  1 root wheel   431 Mar  8  2022 com.apple.security.swcagent.plist
+-rw-r--r--  1 root wheel   409 Mar  8  2022 com.apple.securityd.plist
+-rw-r--r--  1 root wheel   383 Mar  8  2022 com.apple.sharingd.plist
+-rw-r--r--  1 root wheel   402 Mar  8  2022 com.apple.softwarebehaviorservicesd.plist
+-rw-r--r--  1 root wheel   293 Mar  8  2022 com.apple.streaming_zip_conduit.plist
+-rw-r--r--  1 root wheel   552 Mar  8  2022 com.apple.swcd.plist
+-rw-r--r--  1 root wheel   667 Mar  8  2022 com.apple.syncdefaultsd.plist
+-rw-r--r--  1 root wheel   589 Mar  8  2022 com.apple.syslog_relay.plist
+-rw-r--r--  1 root wheel   554 Mar  8  2022 com.apple.syslogd.plist
+-rw-r--r--  1 root wheel   426 Mar  8  2022 com.apple.tccd.plist
+-rw-r--r--  1 root wheel   659 Mar  8  2022 com.apple.timed.plist
+-rw-r--r--  1 root wheel  1004 Mar  8  2022 com.apple.timezoneupdates.tzd.plist
+-rw-r--r--  1 root wheel  1304 Mar  8  2022 com.apple.touchsetupd.plist
+-rw-r--r--  1 root wheel   282 Mar  8  2022 com.apple.tzlinkd.plist
+-rw-r--r--  1 root wheel   491 Mar  8  2022 com.apple.usb.networking.addNetworkInterface.plist
+-rw-r--r--  1 root wheel   637 Mar  8  2022 com.apple.voiced.plist
+-rw-r--r--  1 root wheel   213 Mar  8  2022 com.apple.webinspectord.plist
+-rw-r--r--  1 root wheel   249 Mar  8  2022 com.apple.wifi.wapic.plist
+-rw-r--r--  1 root wheel   401 Mar  8  2022 com.apple.wifiFirmwareLoader.plist
+-rw-r--r--  1 root wheel   254 Mar  8  2022 com.apple.wifid.plist
+-rw-r--r--  1 root wheel   711 Mar  8  2022 com.apple.wirelessproxd.plist
+-rw-r--r--  1 root wheel   354 Dec 30 12:29 com.saurik.Cydia.Startup.plist
+
+===== Jailbreak launch items
+--- /Library/LaunchDaemons/com.blackb0x.postinstall.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+      <string>com.blackb0x.postinstall</string>
+    <key>ProgramArguments</key>
+      <array>
+		<string>/bin/bash</string>
+		<string>/etc/setup.sh</string>
+      </array>
+    <key>StandardErrorPath</key>
+      <string>/dev/null</string>
+    <key>StandardOutPath</key>
+      <string>/dev/null</string>
+    <key>RunAtLoad</key>
+      <true/>
+    <key>UserName</key>
+      <string>root</string>
+</dict>
+</plist>
+
+--- /Library/LaunchDaemons/com.openssh.sshd.plist
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+
+<dict>
+    <key>Label</key>
+    <string>com.openssh.sshd</string>
+
+    <key>Program</key>
+    <string>/usr/libexec/sshd-keygen-wrapper</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/sbin/sshd</string>
+        <string>-i</string>
+    </array>
+
+    <key>SessionCreate</key>
+    <true/>
+
+    <key>Sockets</key>
+    <dict>
+        <key>Listeners</key>
+        <dict>
+            <key>Bonjour</key>
+            <array>
+                <string>ssh</string>
+                <string>sftp-ssh</string>
+            </array>
+
+            <key>SockServiceName</key>
+            <string>ssh</string>
+        </dict>
+    </dict>
+
+    <key>StandardErrorPath</key>
+    <string>/dev/null</string>
+
+    <key>inetdCompatibility</key>
+    <dict>
+        <key>Wait</key>
+        <false/>
+    </dict>
+</dict>
+
+</plist>
+
+===== rc.d
+total 8
+d-wxr----x  2 root wheel 136 Dec 30 12:35 .
+drwxr-xr-x 14 root wheel 952 Dec 30 12:29 ..
+-rwxr-xr-x  1 root wheel  89 Dec 30 12:28 daemonload
+lrwxr-xr-x  1 root wheel  22 Dec 30 12:35 substrate -> /usr/libexec/substrate
+
+===== Loaded non-Apple jobs
+PID	Status	Label
+736	0	com.openssh.sshd.55787E94-1FCA-4FA3-B350-4E660EBC9985
+-	255	com.openssh.sshd
+-	0	com.blackb0x.postinstall
+738	0	com.openssh.sshd.EC40F3C1-8ACC-46E6-A25F-187FB2B6BA28
+
+===== Substrate filters
+--- /Library/MobileSubstrate/DynamicLibraries/0bacon.plist
+{
+    Filter =     {
+        Bundles =         (
+            "com.apple.lowtide"
+        );
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/MobileSafety.plist
+{
+    Filter =     {
+        Bundles =         (
+            "com.apple.springboard"
+        );
+        Flags = 3;
+        Mode = Any;
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/afc2dService.plist
+{
+    Filter =     {
+        CoreFoundationVersion =         (
+            1000
+        );
+        Executables =         (
+            lockdownd
+        );
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/beigelist.plist
+{
+    Filter =     {
+        Bundles =         (
+            "com.apple.lowtide"
+        );
+        CoreFoundationVersion =         (
+            478.23,
+            690.1
+        );
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/beigelist5.plist
+{
+    Filter =     {
+        Bundles =         (
+            "com.apple.lowtide"
+        );
+        CoreFoundationVersion =         (
+            690.1,
+            788
+        );
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/beigelist6.plist
+{
+    Filter =     {
+        Bundles =         (
+            "com.apple.lowtide"
+        );
+        CoreFoundationVersion =         (
+            788,
+            847.27
+        );
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/beigelist7.plist
+{
+    Filter =     {
+        Bundles =         (
+            "com.apple.lowtide"
+        );
+        CoreFoundationVersion =         (
+            847.27
+        );
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/patcyh.plist
+{
+    Filter =     {
+        Executables =         (
+            lsd,
+            installd
+        );
+        Mode = Any;
+    };
+}
+
+--- /Library/MobileSubstrate/DynamicLibraries/updateBGone.plist
+{
+    Filter =     {
+        Bundles =         (
+            "com.apple.lowtide"
+        );
+    };
+}
+
+
+===== Substrate loaded in AppleTV process
+pid: 413
+
+===== SSH server settings
+Protocol 2
+HostKey /etc/ssh/ssh_host_key
+HostKey /etc/ssh/ssh_host_rsa_key
+HostKey /etc/ssh/ssh_host_dsa_key
+PermitRootLogin yes 
+PasswordAuthentication yes 
+PermitEmptyPasswords yes
+GatewayPorts clientspecified
+X11Forwarding yes
+UsePrivilegeSeparation no
+UseDNS no
+Subsystem	sftp	/usr/libexec/sftp-server
+total 156
+drwx------  2 mobile staff    374 Dec 30 12:29 .
+drwxr-xr-x 14 root   wheel    952 Dec 30 12:29 ..
+-rw-r--r--  1 mobile staff 125811 Dec 30 12:29 moduli
+-rw-r--r--  1 mobile staff   1526 Dec 30 12:29 ssh_config
+-rw-------  1 mobile staff    668 Dec 30 12:29 ssh_host_dsa_key
+-rw-r--r--  1 mobile staff    590 Dec 30 12:29 ssh_host_dsa_key.pub
+-rw-------  1 mobile staff    963 Dec 30 12:29 ssh_host_key
+-rw-r--r--  1 mobile staff    627 Dec 30 12:29 ssh_host_key.pub
+-rw-------  1 mobile staff   1675 Dec 30 12:29 ssh_host_rsa_key
+-rw-r--r--  1 mobile staff    382 Dec 30 12:29 ssh_host_rsa_key.pub
+-rw-r--r--  1 mobile staff   3227 Dec 30 12:29 sshd_config
+
+===== Writable by others, in root-run locations
+/usr/libexec/ssh-keysign
+/Library/LaunchDaemons
+/etc/apt
+/etc/apt/apt.conf.d
+/etc/apt/preferences.d
+/etc/apt/sources.list.d
+/etc/apt/sources.list.d/saurik.list
+/etc/apt/sources.list.d/xbmc.list
+/etc/apt/trustdb.gpg
+/etc/apt/trusted.gpg
+/etc/apt/trusted.gpg.d
+
+===== Setup scripts
+--- /etc/setup.sh
+
+#!/bin/sh
+
+echo "Starting post-install" > /var/mobile/Media/blackb0x.log
+
+#vers = $(sw_vers | grep ProductVersion | sed -e "s/^ProductVersion: //")
+#echo "sysversion: $vers" >> /var/mobile/Media/blackb0x.log
+
+#exit 1
+
+#Update firmware info for Cydia
+/bin/sh /usr/libexec/cydia/firmware.sh
+
+echo "Adding replacement default repository" >> /var/mobile/Media/blackb0x.log
+
+/bin/rm -rf /etc/apt/sources.list.d/awkward.list
+/bin/rm -rf /etc/apt/sources.list.d/awkwardtv.list
+
+/bin/rm -rf /etc/apt/sources.list.d/joshtv.list
+
+#Update apt
+echo "Updating apt" >> /var/mobile/Media/blackb0x.log
+apt-get update || echo "Update failed" >> /var/mobile/Media/blackb0x.log 
+#&& exit 1
+
+
+#Stashing
+if [ ! -d /var/stash ]; then
+
+	if /bin/uname -m | grep "AppleTV2" ; then
+
+		#Patch out sandbox profile from AppleTV binary
+		echo "Patching AppleTV entitlements" >> /var/mobile/Media/blackb0x.log
+		#----Extract entitlements
+		ldid -e /Applications/AppleTV.app/AppleTV > /var/tmp/Entitlements.xml
+		#----Remove "seatbelt-profiles" key
+		sed '/seatbelt-profiles/{N;N;N;d;}' /var/tmp/Entitlements.xml > /var/tmp/Patched-Entitlements.xml
+		#----Inject entitlements
+		ldid -S/var/tmp/Patched-Entitlements.xml /Applications/AppleTV.app/AppleTV
+	fi
+
+	echo "Stashing directories" >> /var/mobile/Media/blackb0x.log
+	mkdir -p /var/stash
+
+	mv /Applications /var/stash/
+	mv /usr/include /var/stash/
+	#mv /usr/lib/pam /var/stash/
+	#mv /usr/libexec /var/stash/
+	mv /usr/share /var/stash/
+
+	ln -s /var/stash/Applications /Applications
+	ln -s /var/stash/include /usr/include
+	#ln -s /var/stash/pam /usr/lib/pam
+	#ln -s /var/stash/libexec /usr/libexec
+	ln -s /var/stash/share /usr/share
+
+fi
+
+
+#Debs fixed by JoshTV
+echo "Installing debs" >> /var/mobile/Media/blackb0x.log
+
+mv /rtadvd_307.0.1-2_iphoneos-arm-fixed.deb /private/var/cache/apt/archives/rtadvd_307.0.1-2_iphoneos-arm-fixed.deb
+mv /sqlite3-dylib_3.5.9-1_iphoneos-arm-fixed.deb /private/var/cache/apt/archives/sqlite3-dylib_3.5.9-1_iphoneos-arm-fixed.deb
+mv /sqlite3-lib_3.5.9-2_iphoneos-arm-fixed.deb /private/var/cache/apt/archives/sqlite3-lib_3.5.9-2_iphoneos-arm-fixed.deb
+mv /com.saurik.patcyh_1.2.0_iphoneos-arm-fixed.deb /private/var/cache/apt/archives/com.saurik.patcyh_1.2.0_iphoneos-arm-fixed.deb
+mv /ldid_1-1.2.1_iphoneos-arm.deb /private/var/cache/apt/archives/ldid_1-1.2.1_iphoneos-arm.deb
+mv /uikittools_1.1.12_iphoneos-arm-fixed.deb /private/var/cache/apt/archives/uikittools_1.1.12_iphoneos-arm-fixed.deb
+mv /beigelist_2.2.6-30_iphoneos-arm.deb /private/var/cache/apt/archives/beigelist_2.2.6-30_iphoneos-arm.deb
+mv /com.nito.updatebegone_0.2-1_iphoneos-arm.deb /private/var/cache/apt/archives/com.nito.updatebegone_0.2-1_iphoneos-arm.deb
+
+
+/usr/bin/dpkg -i /private/var/cache/apt/archives/rtadvd_307.0.1-2_iphoneos-arm-fixed.deb
+/usr/bin/dpkg -i /private/var/cache/apt/archives/sqlite3-dylib_3.5.9-1_iphoneos-arm-fixed.deb
+/usr/bin/dpkg -i /private/var/cache/apt/archives/sqlite3-lib_3.5.9-2_iphoneos-arm-fixed.deb
+/usr/bin/dpkg -i /private/var/cache/apt/archives/com.saurik.patcyh_1.2.0_iphoneos-arm-fixed.deb
+/usr/bin/dpkg -i /private/var/cache/apt/archives/ldid_1-1.2.1_iphoneos-arm.deb
+/usr/bin/dpkg -i /private/var/cache/apt/archives/uikittools_1.1.12_iphoneos-arm-fixed.deb
+/usr/bin/dpkg -i /private/var/cache/apt/archives/beigelist_2.2.6-30_iphoneos-arm.deb
+
+
+echo "Installing substrate" >> /var/mobile/Media/blackb0x.log
+apt-get install -y mobilesubstrate
+
+/usr/bin/dpkg -i /private/var/cache/apt/archives/com.nito.updatebegone_0.2-1_iphoneos-arm.deb
+
+/usr/bin/apt-get upgrade -y || echo "Upgrade failed" >> /var/mobile/Media/blackb0x.log
+
+apt-get install -f -y
+
+#Install Apps (nitoTV, Kodi)
+#nitoTV and Kodi icons 1080p (Credit: JoshTV)
+
+#if [ ! -d /Applications/AppleTV.app/Appliances/nitoTV.frappliance ]; then
+	#echo "Installing nitoTV" >> /var/mobile/Media/blackb0x.log
+	#apt-get -y install com.nito.nitoTV
+	#/bin/mv /nito.png /private/var/stash/Applications/AppleTV.app/com.nito.frontrow.appliance.nitoTV\@1080.png
+ 
+    #if [ -d /Applications/Kodi.frappliance ]; then
+    #    killall -9 backboardd
+    #fi
+
+#fi
+
+if [ ! -d /Applications/Kodi.frappliance ]; then
+	echo "Installing Kodi" >> /var/mobile/Media/blackb0x.log
+	/bin/mv /kodi.png /private/var/stash/Applications/AppleTV.app/com.apple.frontrow.appliance.kodi\@1080.png &&
+	apt-get -y --force-yes install org.xbmc.kodi-atv2
+fi
+
+
+echo "Install AFC2" >> /var/mobile/Media/blackb0x.log
+apt-get -y install com.saurik.afc2d
+#apt-get install us.scw.afctwoadd
+
+
+#Finish installation
+echo "Finished installation" >> /var/mobile/Media/blackb0x.log
+echo "" > /private/var/mobile/.blackb0x_installed
+
+
+
+
+--- /etc/rc.d/daemonload
+#!/bin/bash
+/usr/bin/orphan_commander -w syslogd 'launchctl load /Library/LaunchDaemons'
+
+--- /mktar.sh
+#!/bin/bash
+BASEDIR=$(dirname "$0")
+chmod 600 "${BASEDIR}"/etc/ssh/ssh_host*key
+chmod 700 "${BASEDIR}/sbin/sshd"
+tar --owner=root -cf "${BASEDIR}/../src/res/ssh.tar" --exclude=.DS_Store -C "${BASEDIR}" .
+
+--- /var/root/.profile
+
+export LS_COLORS="rs=0:di=01;34:ln=01;36:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arj=01;31:*.taz=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lz=01;31:*.xz=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.jpg=01;35:*.jpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.axv=01;35:*.anx=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.axa=00;36:*.oga=00;36:*.spx=00;36:*.xspf=00;36:"
+
+export PS1="\[\e[96m\]\h\[\e[m\]:\w \[\e[36m\]\u\[\e[m\]\\$ "
+
+alias "ls=ls --color=auto"
+
+===== Files changed in the UI app since firmware
+/Applications/AppleTV.app/Appliances/Kodi.frappliance
+/Applications/AppleTV.app/com.apple.frontrow.appliance.kodi@1080.png
+/Applications/AppleTV.app/com.apple.frontrow.appliance.kodi@720p.png

@@ -1,0 +1,3 @@
+# keep every file byte for byte: the scripts need LF, and Release holds checksums
+* -text
+*.deb binary
