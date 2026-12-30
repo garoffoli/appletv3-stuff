@@ -7,6 +7,8 @@ Backup: `/var/root/restoration/backup-20261230` on the Apple TV, copy in `backup
 - Apps*: `apt-get remove atv-fronttube com.jellyfintv` (home screen restarts)
 - New apps*: `apt-get remove com.legacyappletv.iptv com.legacyappletv.video com.legacyappletv.plaza com.legacyappletv.torrent com.rasdras.atvbrowser`.
   Films, playlists and the list of servers stay; delete `/var/mobile/Library/LegacyVideo.shares` to remove saved passwords.
+- Cast, File, emoji: `apt-get remove com.legacyappletv.cast com.legacyappletv.files com.legacyappletv.emoji com.ps.emojiattributes`.
+  Tried with dpkg; nothing stays except the font, `/Library/Application Support/LegacyATV/AppleColorEmoji.ttf`.
 - Automatic tile order again, after moving a tile by hand*: delete `/var/mobile/Library/FrontTube/tiles-moved-by-hand`
 - HTTPS for apt*: `apt-get remove com.legacyappletv.apt-https`
 - Certificates*: `apt-get remove com.legacyappletv.cacerts` puts the original trust store back

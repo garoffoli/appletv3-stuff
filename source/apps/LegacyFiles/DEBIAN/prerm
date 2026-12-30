@@ -1,0 +1,4 @@
+#!/bin/sh
+launchctl unload /Library/LaunchDaemons/com.legacyappletv.files.plist >/dev/null 2>&1
+rm -f /var/run/latvfiles.sock
+exit 0

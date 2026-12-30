@@ -1,8 +1,9 @@
-/* LegacyIPTV and, built with FILES (LegacyVideo.c), LegacyVideo: two apps for the Apple TV 3 home screen that list
+/* LegacyIPTV and, built with FILES (LegacyVideo.c), LegacyVideo, and with CAST (LegacyCast.c), LegacyCast: apps for the Apple TV 3 home screen that list
  * things to watch and play them with the system's AVPlayer, so with its HTTPS and hardware H.264.
  * IPTV: M3U playlists from /var/mobile/Library/IPTV/playlists.txt, one "Name|address" per line.
  * Video: the .mp4, .m4v, .mov and music files in FOLDER and on network shares (../smb/share.c brings those), with the
- * place where each was left. player.h has what is on the screen while something plays.
+ * place where each was left.
+ * Cast: what a computer or phone on the home network sends (cast.h). player.h has what is on the screen while something plays.
  *
  * Remote. Lists: up/down, left/right a page, Select opens, Menu back. Playing: Play/Pause pauses, left/right go back or on
  * (hold for more), Select opens the options (subtitles, audio), Menu back; IPTV: up/down change channel. */
@@ -11,6 +12,11 @@
 #define APP_CLASS "LATVVideo"
 #define APP_KEY "com.apple.frontrow.appliance.legacyvideo"
 #define APP_NAME "Video"
+#elif defined(CAST)
+#define APP_FILE "LegacyCast"
+#define APP_CLASS "LATVCast"
+#define APP_KEY "com.apple.frontrow.appliance.legacycast"
+#define APP_NAME "Cast"
 #else
 #define APP_FILE "LegacyIPTV"
 #define APP_CLASS "LATVIPTV"
@@ -47,6 +53,9 @@ static int fixing;                           /* 0 not tried, 1 fetching the play
 extern struct dispatch_queue_s _dispatch_main_q;
 static void useFixed(void), backToList(void), draw(void), subData(id d), stopSubs(void);
 static id subConnection, subBytes;
+#ifdef CAST
+static void castStopped(void), castFast(int status, double now), startCast(void); static int castIsPhoto(void);
+#endif
 /* ---- playlists ---- */
 static void add(Item **to, int *n, const char *name, const char *url)
 {
@@ -400,6 +409,9 @@ static void stopPlaying(void)
 	if(fixing) { stopLoading(); fixing = 0; }
 	if(player) { MSG(player, "pause"); MSG1(layer, "setPlayer:", 0); MSG(layer, "removeFromSuperlayer"); MSG(layer, "release"); MSG(player, "release"); MSG(item, "release"); }
 	player = item = layer = 0;
+#ifdef CAST
+	castStopped();
+#endif
 }
 static void play(void)
 {
@@ -452,6 +464,9 @@ static void tick(id self, SEL _cmd, id t)
 		if(objc_getClass("BRBackgroundTaskManager")) MSG(CLS("BRBackgroundTaskManager"), "holdOffBackgroundTasks");
 	}
 	if(failed) return;
+#ifdef CAST
+	if(castIsPhoto()) return;
+#endif
 	if(status == 2 || (status == 0 && ++waited > 25))
 	{
 		id e = status == 2 ? MSG(item, "error") : 0;
@@ -470,6 +485,8 @@ static void tick(id self, SEL _cmd, id t)
 	}
 #ifdef FILES
 	if(status == 1 && ticks > 3 && !paused && seconds("duration") > 0 && seconds("currentTime") >= seconds("duration") - 1) { logline("ended", 0); backToList(); return; }
+#elif defined(CAST)
+	if(status == 1 && !fixing && !paused && ticks == 4 && height() < 1 && strstr(channels[channelAt].url, ".m3u8")) fetchMaster();
 #else
 	if(status == 1 && !fixing && !paused && ticks == 4 && height() < 1) fetchMaster();
 #endif
@@ -497,6 +514,9 @@ static void backToList(void)
 	stopPlaying(); mode = Channels; text(message, 0); listVisible(1); draw();
 }
 
+#ifdef CAST
+#include "cast.h"
+#endif
 
 /* ---- what app.h asks for ---- */
 static void appBuild(void)
@@ -506,6 +526,9 @@ static void appBuild(void)
 	title = label(rect(120, 76, 1200, 84), 60, 1, 0);
 	number = label(rect(1320, 96, 480, 54), 34, 0.55f, 2);
 	for(i = 0; i < ROWS; i++) rows[i] = label(rect(130, TOP + i * ROWH, 1660, ROWH), 40, 0.62f, 0);
+#ifdef CAST
+	photo = view("UIImageView", rect(0, 0, 1920, 1080)); CALL(void, (id, SEL, int))(photo, S("setContentMode:"), 1); hide(photo, 1);   /* 1: whole picture */
+#endif
 	buildPlayer();
 	message = label(rect(260, 400, 1400, 280), 42, 0.85f, 1);
 	CALL(void, (id, SEL, int))(message, S("setNumberOfLines:"), 0);
@@ -517,6 +540,9 @@ static void appOpened(void)
 	mkdir(FOLDER, 0755);
 	mode = Lists; readServers(); if(listAt >= listCount) listAt = 0;
 	draw();
+#elif defined(CAST)
+	replacing = 1; castIdle(); replacing = 0;
+	if(playWhenOpen) castStart();
 #else
 	mode = Lists; readLists();
 	if(listAt >= listCount) listAt = 0;
@@ -546,9 +572,15 @@ static void appClosed(void)
 #ifdef FILES
 	while(depth) { depth--; free(levels[depth].url); free(levels[depth].name); }
 	mode = Lists;
+#elif defined(CAST)
+	mode = Lists; called = playWhenOpen = 0; generation++;
 #endif
 }
+#ifdef CAST
+static void appBuried(void) { if(mode == Playing) castIdle(); }
+#else
 static void appBuried(void) { if(mode == Playing) backToList(); }
+#endif
 static int appRepeats(int k)
 {
 	if(mode == Playing) return !options && (k == 6 || k == 7) && canSkip();
@@ -568,11 +600,17 @@ static void appKey(id self, int k)
 	if(mode == Playing)
 	{
 		if(options) { optionKey(k); return; }
+#ifdef CAST
+		if(k == 1) { castIdle(); closeIfIdle((void *)(long)generation); }
+#else
 		if(k == 1) backToList();
+#endif
 		else if((k == 6 || k == 7) && !failed && canSkip()) skip(k == 6 ? -1 : 1);
 		else if(k == 5) openOptions();
 #ifdef FILES
 		else if(k == 4) openOptions();
+		else if(move) shown = 4;
+#elif defined(CAST)
 		else if(move) shown = 4;
 #else
 		else if(move) { if(channelCount) { channelAt = (channelAt + (back ? -1 : 1) + channelCount) % channelCount; play(); } }
@@ -589,6 +627,8 @@ static void appKey(id self, int k)
 		else if(!up()) { mode = Lists; firstRow = 0; text(message, 0); readServers(); draw(); }
 	}
 	else if(count()) choose();
+#elif defined(CAST)
+	if(k == 1) { if(called) closeIfIdle((void *)(long)generation); else leave(self); }
 #else
 	if(k == 1)
 	{

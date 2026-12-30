@@ -1,0 +1,13 @@
+Package: com.ps.emojiattributes
+Name: EmojiAttributes
+Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6) | cy+cpu.arm
+Conflicts: com.ps.flexmoji
+Description: Various under-the-hood fixes for emoji display.
+Maintainer: PoomSmart
+Author: PoomSmart
+Section: Tweaks
+Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
+Architecture: iphoneos-arm
+Version: 1.10.4-1
+Installed-Size: 632

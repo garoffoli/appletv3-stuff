@@ -1,0 +1,11 @@
+Package: com.legacyappletv.cast
+Name: Cast
+Version: 1.0-4
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Description: Receives video, music and photos from Windows and Android
+ A DLNA media renderer: the Apple TV 3 appears under Cast to Device on Windows and in DLNA apps on Android.
+ Not a Google Cast receiver. Anybody on the home network can send to it.

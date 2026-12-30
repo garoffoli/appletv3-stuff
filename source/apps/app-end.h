@@ -142,4 +142,7 @@ __attribute__((constructor)) static void start(void)
 	appliance = MSG(MSG(CLS(APP_CLASS "Appliance"), "alloc"), "init");
 	CALL(void, (id, SEL, SEL, id, double))(appliance, S("performSelector:withObject:afterDelay:"), S("latvSurvived:"), 0, 30.0);
 	logline("loaded", 0);
+#ifdef CAST
+	startCast();
+#endif
 }

@@ -284,6 +284,9 @@ static void fast(id self, SEL _cmd, id timer_)
 	if(stuck && stuck % 60 == 0 && target < 0 && now >= 0) { goTo(now); logline("asks for the data again", 0); }
 	if(place3(&from, &to, &now) || now >= 0) drawSubtitle(target >= 0 ? -100000 : now);
 	drawBar();
+#ifdef CAST
+	castFast(status, now);                    /* last: it may end the playing */
+#endif
 }
 static id under(const char *cls, Rect r, float grey, float alpha) { id v = view(cls, r); MSG1(v, "setBackgroundColor:", white(grey, alpha)); return v; }
 static void buildPlayer(void)

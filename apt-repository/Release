@@ -4,16 +4,16 @@ Suite: stable
 Codename: stable
 Architectures: iphoneos-arm
 Components: main
-Date: Wed, 30 Dec 2026 15:33:48 GMT
+Date: Wed, 30 Dec 2026 17:00:32 GMT
 MD5Sum:
- 077c4df7e8386d3a050f699b7f0aa3af 7537 Packages
- 67f339be9405518f8468e6bfdb061126 2932 Packages.gz
- f13857ab3e2aad095cf39dab44c11fcb 2993 Packages.bz2
+ 7ca243b5c72013aeb5a39faefa1261c1 10443 Packages
+ 88087b78b43a67fcc4ef0e69306d5469 3989 Packages.gz
+ c8d35c889ef43d46e3a34fa4507a3d03 3936 Packages.bz2
 SHA1:
- 373224b8084a7fcf0f0fd4be8ed98bf097c950d6 7537 Packages
- e060ce4c1fe2d3fbbad968b9df64ee3028dfe006 2932 Packages.gz
- 357067ff456a78fca8157a72d7671046acbdfd9b 2993 Packages.bz2
+ 8bc82d9ac0e6b9a76763d099f09b995aba53c2d8 10443 Packages
+ 4526bea641f657f20cb968420fcce0abe7da5870 3989 Packages.gz
+ 0fef5fc759c583d5599169806c297fdbb6aacaac 3936 Packages.bz2
 SHA256:
- cfe107f51f00cfc9134ae6ddd1a7baafc3bcd7ca8477e88c98c6867110a20d1d 7537 Packages
- 7299e97d08ef1db5d1cfe301ab0d866677c6b013c560ed780a3dc64585a50d5e 2932 Packages.gz
- e83fcd69e558b39903453ac28ed3efb65aeaf5a5816f3674f42827516b1a906d 2993 Packages.bz2
+ 1bb0d456584b8b3d13b22efbf47c1430f3744ad94dd1210febe7b2b596df4e57 10443 Packages
+ aa1a9ceb6f57d3baac4600a1147b9432cc7e3e93d99341af3d3254c52f75ec5e 3989 Packages.gz
+ c6b0cd7bd74b0f27dd90c13a74c71a7f7ab48de57d62d5b44197cc52d527446c 3936 Packages.bz2

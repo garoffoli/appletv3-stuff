@@ -81,8 +81,8 @@ static int find(id list, const char *key)
 }
 /* These come first, in this order. The others depend on the country of the Apple ID and stay as they are; beigelist gives
  * the added apps in another order at every start. */
-static const char *const order[] = {"com.apple.frontrow.appliance.legacyiptv", "com.apple.frontrow.appliance.legacyvideo", "com.apple.frontrow.appliance.jellyfintv", TILE, "com.amazon.appletv",
-	"com.apple.frontrow.appliance.kodi", "com.apple.frontrow.appliance.legacyplaza", "com.atvbrowser.appliance", 0};
+static const char *const order[] = {"com.apple.frontrow.appliance.legacyiptv", "com.apple.frontrow.appliance.legacyvideo", "com.apple.frontrow.appliance.legacycast", "com.apple.frontrow.appliance.jellyfintv", TILE, "com.amazon.appletv",
+	"com.apple.frontrow.appliance.kodi", "com.apple.frontrow.appliance.legacyplaza", "com.atvbrowser.appliance", "com.apple.frontrow.appliance.legacyfiles", 0};
 static void toPlace(id list, int from, int to)
 {
 	id one = MSG(CALL(id, (id, SEL, unsigned))(list, S("objectAtIndex:"), from), "retain");

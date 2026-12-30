@@ -1,6 +1,6 @@
 Package: com.legacyappletv.youtube
 Name: YouTube name, banner and Italian for FrontTube
-Version: 1.0-9
+Version: 1.0-11
 Architecture: iphoneos-arm
 Section: Multimedia
 Priority: optional

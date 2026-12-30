@@ -1,0 +1,11 @@
+Package: com.legacyappletv.emoji
+Name: Newer emoji
+Version: 1.0-1
+Architecture: iphoneos-arm
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 8.0), mobilesubstrate, com.ps.emojiattributes
+Maintainer: AppleTV3-Restoration (local build)
+Description: Shows newer emoji in the home screen and its apps
+ Needs a newer emoji font, which is not included: see INSTALLATION.md. Without it nothing changes.
+ The font of the system stays as it is. After PoomSmart's EmojiFontManager (GPL-3.0).

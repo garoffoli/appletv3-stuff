@@ -12,5 +12,11 @@
   disables itself; delete `/var/mobile/Library/Caches/LegacyIPTV.boot` or `LegacyVideo.boot`.
 - **SMB "Il server non risponde":** wrong address, server off, or a server that only offers SMB 1. Some servers never answer a wrong
   password; that also ends here, after 15 to 30 seconds.
+- **Cast: the PC does not list Apple TV:** both must be on the same network and the Apple TV awake; after a restart wait a minute.
+  Log: `/var/mobile/Library/Logs/LegacyCast.log`.
+- **File "Il servizio dei file non risponde":** `launchctl load /Library/LaunchDaemons/com.legacyappletv.files.plist`. Log:
+  `LegacyFiles.log` in the same folder.
+- **Emoji shown as a question mark:** the font is missing, or the add-on disabled itself after 3 failed starts; see
+  `LegacyEmoji.log`, delete `/var/mobile/Library/Caches/LegacyEmoji.boot`.
 - **A channel does not open:** many broadcasters require newer encryption than this device has.
 - **High load average in `uptime`:** normal here, sleeping system services are counted.

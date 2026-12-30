@@ -1,0 +1,11 @@
+Package: com.legacyappletv.files
+Name: File
+Version: 1.0-2
+Architecture: iphoneos-arm
+Section: Utilities
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Description: A file manager for the whole disk of the Apple TV 3
+ Copy, move, rename, delete, new folder, information, text files. Asks before it deletes or replaces, and refuses
+ to touch the folders the system cannot start without.

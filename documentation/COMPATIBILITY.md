@@ -21,6 +21,14 @@
 | Internet TV: rewind, audio track, the channel's own subtitles | Tested on Rai 1: rewind works, tracks can be chosen. Whether the subtitle text appears was not seen (screenshots do not show it) |
 | Video: files on the Apple TV, resume, skip | Tested |
 | Video: SMB share with password, folders, playback, .srt subtitles, adding and removing a server | Tested against a test server (impacket) on the PC. Not tested against Windows, a NAS, or without a password |
+| Cast from Windows 10's own menu | Tested: film (more than 2 minutes, no stalls), photo, music |
+| Cast: pause, seek, volume, wrong files, junk requests, while another app is open | Tested with a test sender on the PC |
+| Cast from Android, iPhone or other programs; while the Apple TV sleeps or shows the screen saver | Not tested |
+| Google Cast (Chromecast button) | Not possible: senders only accept devices with a certificate from Google |
+| Miracast (project the PC's screen) | Not possible: needs a Wi-Fi Direct link this system does not offer |
+| File: browse, text, information, copy, cancel, move, rename, new folder, delete | Tested, by screenshot, with test files |
+| File: refusal to touch base folders | Tested with a build that changes nothing |
+| Newer emoji, also joined ones and flags | Tested in Cast's title, by screenshot; other apps not checked one by one |
 | Torrent: download from the web page, then watch in Video | Tested with the free film Sintel |
 | Nightwave Plaza | Tested: sound, song names, pause |
 | Browser | Opens; ansa.it loads with a broken layout, it.wikipedia.org stays blank |

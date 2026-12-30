@@ -13,12 +13,18 @@
    and updates use them. The add-on's code is built on the Apple TV with the compiler unpacked in
    `/var/root/restoration/work/toolchain` (101 MB, not installed; the folder can be deleted).
 7. Jellyfin icon. The original was 640x360 and was cropped; the stock size is 284x161.
-8. New home screen apps: Internet TV, Video, Nightwave Plaza (written for this device) and Browser. Each is a folder in
+8. New home screen apps: Internet TV, Video, Cast, File, Nightwave Plaza (written for this device) and Browser. Each is a folder in
    `/Applications/AppleTV.app/Appliances` plus icons; no Apple file is changed.
-9. Two background services, both running as the user mobile: Transmission, and `latvshare`, which reads SMB shares for the Video
-   app and answers only on the Apple TV itself (127.0.0.1:9092).
-10. Tile order, set by the YouTube add-on: Internet TV, Video, Jellyfin, YouTube, Prime Video, Kodi, Nightwave Plaza, Browser, then
-   Apple's. Moving a tile with the remote switches this off for good.
+9. Three background services. Two run as the user mobile: Transmission, and `latvshare`, which reads SMB shares for the Video
+   app and answers only on the Apple TV itself (127.0.0.1:9092). The third, `latvfiles`,
+   does the work of the File app as root, and listens on a socket file that only mobile and root can open.
+10. Cast waits for senders on the home network (UDP 1900, TCP 49494) while the home screen runs.
+11. Newer emoji font, used by the home screen process only. The system's font file is unchanged.
+12. Tile order, set by the YouTube add-on: Internet TV, Video, Cast, Jellyfin, YouTube, Prime Video, Kodi, Nightwave Plaza, Browser,
+   File, then Apple's. Moving a tile with the remote switches this off for good.
+
+The upstream EmojiAttributes package had the flaw described in INSTALLATION: it put 9 entries in `/`. They were removed, and it
+was packed again.
 
 Also changed by testing: the package nano was installed and removed again; apt installed nothing else. The first try with the
 upstream certificate package put 136 entries in `/`; all were removed and `/` was checked afterwards.

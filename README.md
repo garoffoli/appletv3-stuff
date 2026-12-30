@@ -10,8 +10,10 @@ Built and tested on one Apple TV. What works, and what does not, is in [COMPATIB
 | Folder | Content |
 |---|---|
 | `apt-repository/` | Installable packages, with the index files `apt-get` needs |
-| `source/apps/` | Internet TV, Video and Nightwave Plaza, plus the packaging of Browser and Torrent |
+| `source/apps/` | Internet TV, Video, Cast, File and Nightwave Plaza, plus the packaging of Browser and Torrent |
 | `source/smb/` | The helper that lets Video open SMB 2/3 shares |
+| `source/files/` | The helper that does the work of the File app |
+| `source/emoji/` | Add-on that uses a newer emoji font (font not included) |
 | `source/youtube-addon/`, `source/artwork/` | YouTube name, icon, banner and Italian texts for FrontTube; order of the tiles |
 | `source/cacerts/`, `source/apt-https/` | Current root certificates, and HTTPS for apt |
 | `source/jellyfin-icon/` | Home screen icon in the right size for JellyfinTV |
@@ -40,5 +42,7 @@ Transmission build and the ATVBrowser release, which are not included as sources
 | com.legacyappletv.plaza | icon and addresses from [Nightwave Plaza](https://github.com/nightwaveplaza/app-ios) | MIT |
 | com.legacyappletv.cacerts | installer from [Blackb0x--](https://github.com/regulad/Blackb0x--), certificates from Mozilla | AGPL-3.0 |
 | com.legacyappletv.apt-https | downloader from apt7-lib (Telesphoreo) | GPL |
+| com.ps.emojiattributes | [EmojiAttributes](https://github.com/PoomSmart/EmojiAttributes) 1.10.4 by PoomSmart, only packed again so that the old dpkg here can unpack it | GPL-3.0 |
+| com.legacyappletv.emoji | after [EmojiFontManager](https://github.com/PoomSmart/EmojiFontManager) by PoomSmart | GPL-3.0 |
 
 Not affiliated with Apple, Google, Jellyfin, Nightwave Plaza or any broadcaster. Names and logos belong to their owners.

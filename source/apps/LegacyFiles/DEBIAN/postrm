@@ -1,0 +1,5 @@
+#!/bin/sh
+[ "$1" = remove ] || exit 0
+rm -f /var/mobile/Library/Caches/AppleTV/MainMenu/com.apple.frontrow.appliance.legacyfiles@*.png /var/mobile/Library/Caches/LegacyFiles.boot
+[ -n "$ATV_NO_RESTART" ] || killall AppleTV >/dev/null 2>&1
+exit 0

@@ -88,6 +88,60 @@ Description: Mozilla's current root certificates for Apple TV Software 7.x
  Adds 113 roots to the system's additional trust store. No Apple file is changed.
  Installer binary: cainjector from regulad/Blackb0x-- (package 20260923.80).
 
+Package: com.legacyappletv.cast
+Name: Cast
+Version: 1.0-4
+Installed-Size: 142
+Architecture: iphoneos-arm
+Section: Multimedia
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.cast_1.0-4_iphoneos-arm.deb
+Size: 64236
+MD5sum: 4a34e6d9c5ce03423f021f822713499c
+SHA1: 8107830966fa3810bb6a1ac1e750fe5c2d77a203
+SHA256: 3c3b8998d85eec7657245c256fe7b7e4c320cc9a78cc510e8377648ee2b410f8
+Description: Receives video, music and photos from Windows and Android
+ A DLNA media renderer: the Apple TV 3 appears under Cast to Device on Windows and in DLNA apps on Android.
+ Not a Google Cast receiver. Anybody on the home network can send to it.
+
+Package: com.legacyappletv.emoji
+Name: Newer emoji
+Version: 1.0-1
+Installed-Size: 10
+Architecture: iphoneos-arm
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 8.0), mobilesubstrate, com.ps.emojiattributes
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.emoji_1.0-1_iphoneos-arm.deb
+Size: 3748
+MD5sum: d255fc976343ebff1f621395a0cd27f4
+SHA1: 2e2ef67c6ec427ee986917bbe1bad4b7cb4da2dc
+SHA256: ce7d00ec8ffa9190e1b8481af40922c5bfa6464352c669ada7843c6eb8bf4638
+Description: Shows newer emoji in the home screen and its apps
+ Needs a newer emoji font, which is not included: see INSTALLATION.md. Without it nothing changes.
+ The font of the system stays as it is. After PoomSmart's EmojiFontManager (GPL-3.0).
+
+Package: com.legacyappletv.files
+Name: File
+Version: 1.0-2
+Installed-Size: 113
+Architecture: iphoneos-arm
+Section: Utilities
+Priority: optional
+Depends: firmware (>= 8.0), beigelist
+Maintainer: AppleTV3-Restoration (local build)
+Filename: ./com.legacyappletv.files_1.0-2_iphoneos-arm.deb
+Size: 50474
+MD5sum: d78640613731d87a3c7383505bcdb01e
+SHA1: c8888c199434bc5a9b417101f09c6072dcbd6df3
+SHA256: 5dd337c3b7658a4bbdde1194258b50fdb7447088e12e7c0549cda0ad139d8b47
+Description: A file manager for the whole disk of the Apple TV 3
+ Copy, move, rename, delete, new folder, information, text files. Asks before it deletes or replaces, and refuses
+ to touch the folders the system cannot start without.
+
 Package: com.legacyappletv.iptv
 Name: Internet TV
 Version: 1.2-4
@@ -161,21 +215,40 @@ Description: Plays the video and music files on the Apple TV 3
 
 Package: com.legacyappletv.youtube
 Name: YouTube name, banner and Italian for FrontTube
-Version: 1.0-9
+Version: 1.0-11
 Installed-Size: 75
 Architecture: iphoneos-arm
 Section: Multimedia
 Priority: optional
 Depends: atv-fronttube (>= 1.0), mobilesubstrate
 Maintainer: AppleTV3-Restoration (local build)
-Filename: ./com.legacyappletv.youtube_1.0-9_iphoneos-arm.deb
-Size: 45064
-MD5sum: 04ac095940be53e7c7e0b799ac5734f6
-SHA1: 876a1e7d7a73c83dcd9bd0863bfe4b3f8299dd6f
-SHA256: 630fe69c779917d73f19bce064e8f0407903792bd1fb066d3a9dd489df0208a7
+Filename: ./com.legacyappletv.youtube_1.0-11_iphoneos-arm.deb
+Size: 45104
+MD5sum: 01fda10c55da705bca3788a59729f458
+SHA1: b6a812762ad2b81345993990c9fcb7ffbe17f9dc
+SHA256: b962ff37c4a947191dff1b0433fd1b0e8cb7777ef0872630ed79fbc8ee47760e
 Description: Shows FrontTube as YouTube, with its own banner and Italian texts
  Changes no file of FrontTube or Apple, so FrontTube's own updates keep working. Italian is used when the Apple TV
  is set to Italian. Removing the package brings back FrontTube's own look.
+
+Package: com.ps.emojiattributes
+Name: EmojiAttributes
+Depends: firmware (>= 5.1), mobilesubstrate, com.opa334.libundirect (>= 1.1.6) | cy+cpu.arm
+Conflicts: com.ps.flexmoji
+Filename: ./com.ps.emojiattributes_1.10.4-1_iphoneos-arm.deb
+Size: 131722
+MD5sum: 04b1ed60624bd2cd3997ccb988cf748c
+SHA1: 07c24b9a3a89cc402125fda7240dbfce312cb477
+SHA256: 21569ab002ddf31eb98e83a0d9afdc30496200be00a33ba0f2647567f91d7752
+Description: Various under-the-hood fixes for emoji display.
+Maintainer: PoomSmart
+Author: PoomSmart
+Section: Tweaks
+Depiction: https://poomsmart.github.io/repo/depictions/emojiattributes.html
+SileoDepiction: https://poomsmart.github.io/repo/sileodepictions/emojiattributes.json
+Architecture: iphoneos-arm
+Version: 1.10.4-1
+Installed-Size: 632
 
 Package: com.rasdras.atvbrowser
 Name: Browser
